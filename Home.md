@@ -1,3 +1,3 @@
 Welcome to the Teardown-Chaos-Mod wiki!
 
-From here I will link several resources on how to create your own effects.
+On the right you can find several steps to creating your own effects.

@@ -21,3 +21,20 @@ jetpack = {
 	onEffectEnd = function(vars) end,
 },
 ```
+
+Alternatively here is an example of an effect that does something when started and stopped.
+```lua
+slomo25 = {
+	name = "0.2x Gamespeed",
+	effectDuration = 12,
+	effectLifetime = 0,
+	effectVariables = {},
+	onEffectStart = function(vars) 
+		timeScale = 0.25
+	end,
+	onEffectTick = function(vars) end,
+	onEffectEnd = function(vars) 
+		timeScale = 1
+	end,
+},
+```

@@ -23,6 +23,7 @@ jetpack = {
 ```
 
 Alternatively here is an example of an effect that does something when started and stopped.
+
 (This example is based on an outdated version of the mod, it no longer handles timescale and leaves that to effect ticks.)
 ```lua
 slomo25 = {

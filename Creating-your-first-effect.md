@@ -52,4 +52,4 @@ This will now when it gets picked spawn an explosion on the player with a size o
 Now put this table into the chaosEffects.effects table. (You'll find this effect there already.)
 Make sure to check your commas so it doesn't abruptly end the table.
 
-[Next step: Testing your effect](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Testing-your-effects.)
+[Next page: Testing your effect](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Testing-your-effects.)

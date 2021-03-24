@@ -16,6 +16,7 @@ effectTemplate = {
 	onEffectTick = function(vars) end, -- Program your effect in this function. Not called for non-timed effects.
 	onEffectEnd = function(vars) end, -- Called for timed effects on end.
 },
+```
 
 To start, name your effect. Both the table name itself and the name in the table.
 Make sure to give the table name something unique, this is never shown to the player so feel free put your name in it if you wish.
@@ -40,13 +41,13 @@ explosionAtPlayer = {
 	effectLifetime = 0,
 	effectVariables = {},
 	onEffectStart = function(vars) 
-		Explosion(GetPlayerPos(), 5)
+		Explosion(GetPlayerPos(), 7.5)
 	end,
 	onEffectTick = function(vars) end,
 	onEffectEnd = function(vars) end,
 },
 ```
-This will now when it gets picked spawn an explosion on the player with a size of 5.
+This will now when it gets picked spawn an explosion on the player with a size of 7.5.
 
 Now put this table into the chaosEffects.effects table. (You'll find this effect there already.)
 Make sure to check your commas so it doesn't abruptly end the table.

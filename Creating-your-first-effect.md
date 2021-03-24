@@ -4,7 +4,7 @@ If you wish to add your own effect you will have to add it to this file in the c
 Below is the example also found in the chaosEffects table.
 With comments explaining each variable and its usage.
 From here on out I'll be using the template without comments.
-```
+```lua
 effectTemplate = {
 	name = "Name", -- This is what shows up on the UI.
 	effectDuration = 0, -- If more than 0 this is a timed effect and will last.
@@ -21,7 +21,7 @@ effectTemplate = {
 To start, name your effect. Both the table name itself and the name in the table.
 Make sure to give the table name something unique, this is never shown to the player so feel free put your name in it if you wish.
 It is required to be unique so it doesn't conflict with other effects.
-```
+```lua
 explosionAtPlayer = {
 	name = "Explode Player",
 	effectDuration = 0,
@@ -34,7 +34,7 @@ explosionAtPlayer = {
 ```
 
 Because this is a once only effect we can work in the onEffectStart here to make our effect work.
-```
+```lua
 explosionAtPlayer = {
 	name = "Explode Player",
 	effectDuration = 0,

@@ -14,3 +14,5 @@ local testThisEffect = "explosionAtPlayer"
 ```
 
 Be sure to empty this string once you're done testing to reset the mod back to normal.
+
+Now you're ready for [Timed Effects](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Timed-effects)

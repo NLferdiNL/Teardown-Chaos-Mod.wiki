@@ -39,4 +39,4 @@ slomo25 = {
 },
 ```
 
-Next page: [Touching the UI](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Touching-the-UI)
+[Next page: Touching the UI](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Touching-the-UI)

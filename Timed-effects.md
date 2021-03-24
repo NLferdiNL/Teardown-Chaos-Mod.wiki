@@ -38,3 +38,5 @@ slomo25 = {
 	end,
 },
 ```
+
+Next page: [Touching the UI](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Touching-the-UI)

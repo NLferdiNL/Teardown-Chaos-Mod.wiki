@@ -9,6 +9,7 @@ effectTemplate = {
 	name = "Name", -- This is what shows up on the UI.
 	effectDuration = 0, -- If more than 0 this is a timed effect and will last.
 	effectLifetime = 0, -- Keep this at 0, this is how long the effect has been running for.
+	effectSFX = {}, -- Locations of SFX. Will be replaced by their handle during setup.
 	effectVariables = {}, -- Any variables the effect has access to. 
 			      -- The reason you want your variables in here rather than its parent Table is readability.
 			      -- The effect does get full access to itself so you can edit every variable in it.
@@ -26,6 +27,7 @@ explosionAtPlayer = {
 	name = "Explode Player",
 	effectDuration = 0,
 	effectLifetime = 0,
+	effectSFX = {},
 	effectVariables = {},
 	onEffectStart = function(vars) end,
 	onEffectTick = function(vars) end,
@@ -39,6 +41,7 @@ explosionAtPlayer = {
 	name = "Explode Player",
 	effectDuration = 0,
 	effectLifetime = 0,
+	effectSFX = {},
 	effectVariables = {},
 	onEffectStart = function(vars) 
 		Explosion(GetPlayerPos(), 7.5)

@@ -13,6 +13,7 @@ myGlasses = {
 	name = "My Glasses!",
 	effectDuration = 12,
 	effectLifetime = 0,
+	effectSFX = {},
 	effectVariables = {},
 	onEffectStart = function(vars) end,
 	onEffectTick = function(vars)

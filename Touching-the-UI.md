@@ -22,3 +22,5 @@ myGlasses = {
 	onEffectEnd = function(vars) end,
 },
 ```
+
+[Next Page: Using Sound](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Using-sound)

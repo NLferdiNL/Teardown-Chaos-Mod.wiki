@@ -25,18 +25,20 @@ jetpack = {
 
 Alternatively here is an example of an effect that does something when started and stopped.
 ```lua
-slomo25 = {
-	name = "0.2x Gamespeed",
-	effectDuration = 12,
+instantDeath = {
+	name = "Suicide",
+	effectDuration = 5,
 	effectLifetime = 0,
 	effectSFX = {},
 	effectVariables = {},
 	onEffectStart = function(vars) 
-		timeScale = 0.25
+		SetPlayerHealth(0)
 	end,
 	onEffectTick = function(vars) end,
-	onEffectEnd = function(vars) 
-		timeScale = 1
+	onEffectEnd = function(vars)
+		if GetPlayerHealth() <= 0 then
+			RespawnPlayer() -- This is used on maps that don't auto respawn you.
+		end
 	end,
 },
 ```

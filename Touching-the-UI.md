@@ -14,6 +14,7 @@ myGlasses = {
 	effectDuration = 12,
 	effectLifetime = 0,
 	effectSFX = {},
+	hideTimer = false,
 	effectVariables = {},
 	onEffectStart = function(vars) end,
 	onEffectTick = function(vars)

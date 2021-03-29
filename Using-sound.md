@@ -6,6 +6,7 @@ knocking = {
 	name = "Who's there?",
 	effectDuration = 15,
 	effectLifetime = 0,
+	hideTimer = false,
 	effectSFX = {{isLoop = false, soundPath = "MOD/sfx/knock.ogg"}},
 	effectVariables = {},
 	onEffectStart = function(vars) 

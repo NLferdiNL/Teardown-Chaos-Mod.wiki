@@ -7,6 +7,7 @@ jetpack = {
 	name = "Jetpack",
 	effectDuration = 15,
 	effectLifetime = 0,
+	hideTimer = false,
 	effectSFX = {},
 	effectVariables = {},
 	onEffectStart = function(vars) end,
@@ -26,9 +27,10 @@ jetpack = {
 Alternatively here is an example of an effect that does something when started and stopped.
 ```lua
 instantDeath = {
-	name = "Suicide",
+	name = "Instant Death",
 	effectDuration = 5,
 	effectLifetime = 0,
+	hideTimer = true,
 	effectSFX = {},
 	effectVariables = {},
 	onEffectStart = function(vars) 

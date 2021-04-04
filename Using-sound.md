@@ -17,3 +17,5 @@ knocking = {
 	onEffectEnd = function(vars) end,
 },
 ```
+
+[Next step: Using Sprites](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Using-Sprites)

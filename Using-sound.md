@@ -18,4 +18,4 @@ knocking = {
 },
 ```
 
-[Next step: Using ssprites](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Using-Sprites)
+[Next step: Using sprites](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Using-Sprites)

@@ -11,6 +11,7 @@ effectTemplate = {
 	effectLifetime = 0, -- Keep this at 0, this is how long the effect has been running for.
 	hideTimer = false, -- For effects that trick the player.
 	effectSFX = {}, -- Locations of SFX. Will be replaced by their handle during setup.
+	effectSprites = {}, -- Locations of sprites. Will be replaced by their handle during setup.
 	effectVariables = {}, -- Any variables the effect has access to. 
 			      -- The reason you want your variables in here rather than its parent Table is readability.
 			      -- The effect does get full access to itself so you can edit every variable in it.
@@ -30,6 +31,7 @@ explosionAtPlayer = {
 	effectLifetime = 0,
 	hideTimer = false,
 	effectSFX = {},
+	effectSprites = {},
 	effectVariables = {},
 	onEffectStart = function(vars) end,
 	onEffectTick = function(vars) end,
@@ -45,6 +47,7 @@ explosionAtPlayer = {
 	effectLifetime = 0,
 	hideTimer = false,
 	effectSFX = {},
+	effectSprites = {},
 	effectVariables = {},
 	onEffectStart = function(vars) 
 		Explosion(GetPlayerPos(), 7.5)

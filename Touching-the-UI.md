@@ -25,4 +25,4 @@ myGlasses = {
 },
 ```
 
-[Next Page: Using Sound](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Using-sound)
+[Next Page: Using sound](https://github.com/NLferdiNL/Teardown-Chaos-Mod/wiki/Using-sound)

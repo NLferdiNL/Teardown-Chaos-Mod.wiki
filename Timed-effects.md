@@ -9,6 +9,7 @@ jetpack = {
 	effectLifetime = 0,
 	hideTimer = false,
 	effectSFX = {},
+	effectSprites = {},
 	effectVariables = {},
 	onEffectStart = function(vars) end,
 	onEffectTick = function(vars)
@@ -32,6 +33,7 @@ instantDeath = {
 	effectLifetime = 0,
 	hideTimer = true,
 	effectSFX = {},
+	effectSprites = {},
 	effectVariables = {},
 	onEffectStart = function(vars) 
 		SetPlayerHealth(0)

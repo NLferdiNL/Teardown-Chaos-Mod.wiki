@@ -8,6 +8,7 @@ knocking = {
 	effectLifetime = 0,
 	hideTimer = false,
 	effectSFX = {{isLoop = false, soundPath = "MOD/sfx/knock.ogg"}},
+	effectSprites = {},
 	effectVariables = {},
 	onEffectStart = function(vars) 
 		PlaySound(vars.effectSFX[1])
